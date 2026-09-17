@@ -101,10 +101,10 @@ function Model3D({ scrollY }) {
   useFrame((state) => {
     if (groupRef.current) {
       const time = state.clock.getElapsedTime();
-      
+
       // Rotación sobre su propio eje (Y) basado en el scroll vertical de la ventana
       groupRef.current.rotation.y = -0.45 + scrollY.current * 0.0035;
-      
+
       // Oscilación e inclinación sutil para dar la sensación de gravedad cero flotando en el fondo
       groupRef.current.rotation.x = 0.22 + Math.sin(time * 0.5) * 0.06;
       groupRef.current.rotation.z = Math.sin(time * 0.3) * 0.03 + (scrollY.current * 0.0002);
@@ -144,7 +144,7 @@ function ScrollHeadset() {
           <directionalLight position={[-5, 5, -5]} intensity={1.0} />
           <pointLight position={[2, 3, 2]} intensity={1.5} color="#45d6c0" />
           <pointLight position={[-2, -3, 2]} intensity={1.5} color="#8c7ff0" />
-          
+
           {/* Centrado y redimensionado automático por Drei Stage sin texturas de entorno extra */}
           <Stage intensity={1.0} environment={null} adjustCamera={true}>
             <Model3D scrollY={scrollY} />
@@ -248,7 +248,14 @@ export default function TiposRealidadVirtual() {
           ))}
         </section>
 
-        <footer>Infografía educativa · Tipos de realidad extendida (VR · AR · MR)</footer>
+        <footer>
+          <p>Infografía educativa · Tipos de realidad extendida (VR · AR · MR)</p>
+          <p className="sources">
+            Fuentes de información: Milgram &amp; Kishino (1994) "A Taxonomy of Mixed
+            Reality Visual Displays" · Especificaciones de hardware de Meta, Sony,
+            Apple y Microsoft.
+          </p>
+        </footer>
       </div>
     </div>
   );

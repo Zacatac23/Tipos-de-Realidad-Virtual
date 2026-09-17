@@ -1,0 +1,20 @@
+:root {
+  --bg: #0f1420;
+  --bg-elev: #161c2c;
+  --bg-card: #131829;
+  --line: rgba(255, 255, 255, 0.09);
+  --text-primary: #edeff7;
+  --text-secondary: #99a2b8;
+  --text-muted: #6b7284;
+  --vr: #8c7ff0;
+  --vr-dim: rgba(140, 127, 240, 0.14);
+  --ar: #45d6c0;
+  --ar-dim: rgba(69, 214, 192, 0.14);
+  --mr: #f2895f;
+  --mr-dim: rgba(242, 137, 95, 0.14);
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+}
