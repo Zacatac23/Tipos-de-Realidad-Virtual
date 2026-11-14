@@ -1,0 +1,867 @@
+.sensory-page {
+  background:
+    radial-gradient(circle, rgba(255, 255, 255, 0.05) 1px, transparent 1px) 0 0 / 28px 28px,
+    radial-gradient(1200px 500px at 50% -10%, rgba(140, 127, 240, 0.12), transparent 70%),
+    radial-gradient(800px 400px at 80% 60%, rgba(69, 214, 192, 0.06), transparent 70%),
+    radial-gradient(800px 400px at 20% 80%, rgba(242, 137, 95, 0.06), transparent 70%),
+    var(--bg);
+  color: var(--text-primary);
+  font-family: "Inter", ui-sans-serif, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+.sensory-page * {
+  box-sizing: border-box;
+}
+
+.sensory-page .wrap {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 72px 24px 100px;
+}
+
+/* Header */
+.sensory-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.sensory-header .eyebrow {
+  display: inline-block;
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  border: 1px solid var(--line);
+  border-radius: 100px;
+  padding: 6px 16px;
+  margin-bottom: 24px;
+}
+
+.sensory-header h1 {
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-weight: 700;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  margin-bottom: 18px;
+}
+
+.sensory-header h1 span {
+  color: var(--vr);
+  background: linear-gradient(135deg, #a79bf8 0%, #45d6c0 50%, #f2895f 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sensory-header .subtitle {
+  font-size: 17px;
+  color: var(--text-secondary);
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+/* Tarjeta Introductoria Neurocientífica */
+.sensory-intro-card {
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 30px;
+  margin-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.25);
+  position: relative;
+  overflow: hidden;
+}
+
+.sensory-intro-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--vista), var(--oido), var(--tacto), var(--olfato), var(--gusto));
+}
+
+.sensory-intro-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.sensory-badge-pill {
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ar);
+  background: var(--ar-dim);
+  border: 1px solid rgba(69, 214, 192, 0.3);
+  padding: 4px 12px;
+  border-radius: 6px;
+}
+
+.sensory-intro-card h2 {
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+  color: var(--text-primary);
+}
+
+.sensory-intro-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.sensory-intro-card strong {
+  color: var(--text-primary);
+}
+
+.sensory-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 4px;
+}
+
+.sensory-pillar-item {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sensory-pillar-item .pillar-title {
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sensory-pillar-item .pillar-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.sensory-pillar-item p {
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.45;
+  margin: 0;
+}
+
+/* Radar / Dashboard de Madurez Sensorial */
+.sensory-dashboard {
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 36px;
+}
+
+.dashboard-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.dashboard-title-row h3 {
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.dashboard-meta {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.sensory-bars-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+}
+
+.sensory-bar-card {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: center;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+  cursor: pointer;
+}
+
+.sensory-bar-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.sensory-bar-card.active {
+  border-color: var(--card-color);
+  background: rgba(22, 28, 44, 0.9);
+  box-shadow: 0 0 16px -4px var(--card-dim);
+}
+
+.sensory-bar-icon {
+  width: 28px;
+  height: 28px;
+  margin: 0 auto;
+  color: var(--card-color);
+}
+
+.sensory-bar-name {
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.sensory-bar-track {
+  width: 100%;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 99px;
+  overflow: hidden;
+  margin: 4px 0;
+}
+
+.sensory-bar-fill {
+  height: 100%;
+  border-radius: 99px;
+  background: var(--card-color);
+  transition: width 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sensory-bar-val {
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--card-color);
+}
+
+.sensory-bar-tag {
+  font-size: 10px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* Filtros Interactivos */
+.filters-wrap {
+  margin-bottom: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.filter-heading {
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+}
+
+.filters-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.filter-btn {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  color: var(--text-secondary);
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 7px 16px;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.filter-btn:hover {
+  color: var(--text-primary);
+  border-color: rgba(255, 255, 255, 0.25);
+  background: var(--bg-elev);
+}
+
+.filter-btn.active {
+  background: var(--btn-dim, var(--vr-dim));
+  color: var(--btn-color, var(--vr));
+  border-color: var(--btn-color, rgba(140, 127, 240, 0.45));
+}
+
+/* Lista / Tarjetas de Sentidos */
+.senses-list {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin-bottom: 56px;
+}
+
+.sense-card {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--card-accent);
+  border-radius: 18px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  position: relative;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  overflow: hidden;
+}
+
+.sense-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 36px -10px rgba(0, 0, 0, 0.6);
+  border-color: rgba(255, 255, 255, 0.18);
+  border-left-color: var(--card-accent);
+}
+
+/* Clases de colores para las tarjetas */
+.sense-card.vista {
+  --card-accent: var(--vista);
+  --card-dim: var(--vista-dim);
+}
+.sense-card.oido {
+  --card-accent: var(--oido);
+  --card-dim: var(--oido-dim);
+}
+.sense-card.tacto {
+  --card-accent: var(--tacto);
+  --card-dim: var(--tacto-dim);
+}
+.sense-card.olfato {
+  --card-accent: var(--olfato);
+  --card-dim: var(--olfato-dim);
+}
+.sense-card.gusto {
+  --card-accent: var(--gusto);
+  --card-dim: var(--gusto-dim);
+}
+
+/* Cabecera de la Tarjeta */
+.sense-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.sense-identity {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.sense-icon-bubble {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: var(--card-dim);
+  border: 1px solid var(--card-accent);
+  color: var(--card-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 0 16px -4px var(--card-dim);
+}
+
+.sense-icon-bubble svg {
+  width: 26px;
+  height: 26px;
+}
+
+.sense-titles h2 {
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 4px 0;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sense-organ-tag {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.sense-organ-tag span {
+  color: var(--card-accent);
+  font-weight: 600;
+}
+
+.sense-header-badges {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.status-badge {
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--card-accent);
+  background: var(--card-dim);
+  border: 1px solid var(--card-accent);
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.immersion-score-badge {
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid var(--line);
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+/* Descripción del mecanismo */
+.sense-mechanism {
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 18px 20px;
+}
+
+.mechanism-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--card-accent);
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.sense-mechanism p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--text-primary);
+}
+
+/* Grid de Dispositivos y Retos */
+.sense-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.detail-box {
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.detail-box-title {
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.detail-box p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+.detail-box strong {
+  color: var(--text-primary);
+}
+
+/* Tags de especificaciones */
+.sense-specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.spec-chip {
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 10px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--text-secondary);
+}
+
+/* Mini Simulador Interactivo de la Tarjeta */
+.sense-simulator-box {
+  background: linear-gradient(180deg, rgba(22, 28, 44, 0.7) 0%, rgba(15, 20, 32, 0.9) 100%);
+  border: 1px dashed rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.simulator-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.simulator-label {
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.simulator-label span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--card-accent);
+  box-shadow: 0 0 8px var(--card-accent);
+}
+
+.simulator-buttons {
+  display: flex;
+  gap: 6px;
+}
+
+.sim-btn {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  color: var(--text-secondary);
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.sim-btn:hover {
+  color: var(--text-primary);
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+.sim-btn.active {
+  background: var(--card-dim);
+  color: var(--card-accent);
+  border-color: var(--card-accent);
+}
+
+.simulator-preview {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sim-preview-icon {
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+/* Tabla / Matriz Comparativa */
+.sensory-matrix-section {
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 28px;
+  margin-bottom: 48px;
+}
+
+.matrix-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.matrix-header h3 {
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  color: var(--text-primary);
+}
+
+.matrix-header p {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.matrix-table-wrap {
+  overflow-x: auto;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+}
+
+.matrix-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  text-align: left;
+}
+
+.matrix-table th {
+  background: var(--bg-card);
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.matrix-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--line);
+  color: var(--text-secondary);
+}
+
+.matrix-table tr:last-child td {
+  border-bottom: none;
+}
+
+.matrix-table tr:hover td {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.sense-td-name {
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-weight: 700;
+  color: var(--text-primary) !important;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.badge-tag-mature {
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.badge-tag-mature.alta {
+  background: rgba(69, 214, 192, 0.15);
+  color: var(--ar);
+  border: 1px solid rgba(69, 214, 192, 0.3);
+}
+
+.badge-tag-mature.media {
+  background: rgba(242, 137, 95, 0.15);
+  color: var(--mr);
+  border: 1px solid rgba(242, 137, 95, 0.3);
+}
+
+.badge-tag-mature.experimental {
+  background: rgba(255, 101, 132, 0.15);
+  color: #ff6584;
+  border: 1px solid rgba(255, 101, 132, 0.3);
+}
+
+/* Sección de Desconexión Vestibular / Motion Sickness */
+.sensory-conflict-box {
+  background: linear-gradient(135deg, rgba(242, 137, 95, 0.08) 0%, rgba(22, 28, 44, 0.6) 100%);
+  border: 1px solid rgba(242, 137, 95, 0.3);
+  border-radius: 16px;
+  padding: 26px;
+  margin-bottom: 48px;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.conflict-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--mr-dim);
+  border: 1px solid var(--mr);
+  color: var(--mr);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.conflict-content h3 {
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 8px 0;
+}
+
+.conflict-content p {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin: 0 0 10px 0;
+}
+
+.conflict-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* Sección del Futuro: BCI y Full Dive */
+.future-bci-card {
+  background: linear-gradient(135deg, rgba(140, 127, 240, 0.1) 0%, var(--bg-elev) 100%);
+  border: 1px solid rgba(140, 127, 240, 0.3);
+  border-radius: 16px;
+  padding: 30px;
+  margin-bottom: 48px;
+}
+
+.future-badge {
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--vr);
+  background: var(--vr-dim);
+  border: 1px solid rgba(140, 127, 240, 0.3);
+  padding: 4px 12px;
+  border-radius: 6px;
+  display: inline-block;
+  margin-bottom: 12px;
+}
+
+.future-bci-card h3 {
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 12px 0;
+  color: var(--text-primary);
+}
+
+.future-bci-card p {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  margin: 0 0 14px 0;
+}
+
+.future-bci-card p:last-child {
+  margin-bottom: 0;
+}
+
+/* Footer Educativo */
+.sensory-page footer {
+  text-align: center;
+  font-family: "Space Grotesk", ui-sans-serif, sans-serif;
+  font-size: 13px;
+  color: var(--text-muted);
+  border-top: 1px solid var(--line);
+  padding-top: 32px;
+}
+
+/* Responsividad */
+@media (max-width: 860px) {
+  .sensory-bars-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .sensory-pillars {
+    grid-template-columns: 1fr;
+  }
+  .sense-details-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .sensory-page .wrap {
+    padding: 48px 16px 80px;
+  }
+  .sensory-bars-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .sensory-conflict-box {
+    flex-direction: column;
+  }
+  .sense-header-badges {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}

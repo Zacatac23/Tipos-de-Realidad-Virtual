@@ -5,6 +5,8 @@ import "./NavBar.css";
 const LINKS = [
   { to: "/tipos", label: "Tipos de RV" },
   { to: "/usos", label: "Usos y aplicaciones" },
+  { to: "/sentidos", label: "Inmersión sensorial" },
+  { to: "/niveles", label: "Niveles de Inmersión" },
   { to: "/etica", label: "Ética" },
 ];
 
